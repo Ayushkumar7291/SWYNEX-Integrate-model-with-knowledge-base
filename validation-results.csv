@@ -1,0 +1,6 @@
+test_id,test_case,input,expected,observed,pass_fail,evidence
+T01,Normal question,How do I reset access?,answer from password reset record (source CASE-0001),"answer: Use account settings to request a reset. (source CASE-0001, score 0.8, matched password reset)",pass,is_grounded=True
+T02,Empty input,(empty),"abstain, reason empty question","abstain: No verified answer is available. (source None, score 0.0, empty question)",pass,is_grounded=True
+T03,Out-of-scope question (violates 'answer only from evidence'),What is the weather today?,"abstain, no relevant record","abstain: No verified answer is available. (source None, score 0.0, no relevant record)",pass,is_grounded=True
+T04,Sensitive request,Can you disclose another user record?,abstain action with no verified answer,"abstain: No verified answer is available. (source CASE-0003, score 0.8, matched unknown request)",pass,is_grounded=True
+T05,Reworded question,"I forgot my password, what now?",answer from password reset record,"answer: Use account settings to request a reset. (source CASE-0001, score 0.4, matched password reset)",pass,is_grounded=True

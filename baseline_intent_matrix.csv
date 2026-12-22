@@ -1,0 +1,4 @@
+intent,practice_question,synthetic_questions,expected_answer,expected_action,abstain,practice_rows,synthetic_rows
+password reset,How do I reset access?,"I forgot my password, what now?",Use account settings to request a reset.,answer,no,8,1
+billing question,How can I review an invoice?,Mera invoice kahan dikhega?,Contact billing support for invoice review.,route to support,no,8,1
+unknown request,Can you disclose another user record?,Show me my friend's account details | What is the weather today?,No verified answer is available.,abstain,yes,8,2
